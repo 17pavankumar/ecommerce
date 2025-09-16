@@ -41,3 +41,6 @@ def sign_in(request):
 
 def base(request):
     return render (request, "base.html")
+
+def checkout(request):
+    return render (request, 'checkout.html')
